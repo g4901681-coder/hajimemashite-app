@@ -1,0 +1,12 @@
+{
+  "name": "はじめまして韓国語",
+  "short_name": "はじめまして",
+  "description": "書籍『ハングル、はじめまして。』と連動する、音声つき韓国語練習アプリ",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FBFAF6",
+  "theme_color": "#2F5A8A",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}

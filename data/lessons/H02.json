@@ -1,0 +1,143 @@
+{
+  "id": "H2",
+  "phrase": {
+    "ko": "아 어 오 우 으 이",
+    "kana": "ア オ オ ウ ウ イ",
+    "ja": "基本の母音"
+  },
+  "goal": "基本の母音を聞き分ける",
+  "grammar": [
+    {
+      "title": "基本の母音",
+      "explanation": "ㅓ と ㅗ はどちらも「オ」に近い音。ㅓ は口を大きく開け、ㅗ は唇を丸めます。ㅡ は唇を横に引いた「ウ」です。",
+      "examples": [
+        {
+          "ko": "아",
+          "kana": "ア",
+          "ja": "口を大きく開けて"
+        },
+        {
+          "ko": "어",
+          "kana": "オ",
+          "ja": "口を開いたまま"
+        },
+        {
+          "ko": "오",
+          "kana": "オ",
+          "ja": "唇を丸めて"
+        },
+        {
+          "ko": "우",
+          "kana": "ウ",
+          "ja": "唇を丸めて前に"
+        },
+        {
+          "ko": "으",
+          "kana": "ウ",
+          "ja": "唇を横に引いて"
+        },
+        {
+          "ko": "이",
+          "kana": "イ",
+          "ja": "日本語のイ"
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "ko": "아이",
+      "kana": "アイ",
+      "ja": "子ども"
+    },
+    {
+      "ko": "오이",
+      "kana": "オイ",
+      "ja": "きゅうり"
+    },
+    {
+      "ko": "우유",
+      "kana": "ウユ",
+      "ja": "牛乳"
+    },
+    {
+      "ko": "이",
+      "kana": "イ",
+      "ja": "歯"
+    }
+  ],
+  "exercises": [
+    {
+      "type": "listen",
+      "audio": "어",
+      "prompt": "聞こえた音は？",
+      "choices": [
+        "어",
+        "오"
+      ],
+      "answer": 0,
+      "choicesAreKo": true
+    },
+    {
+      "type": "listen",
+      "audio": "오",
+      "prompt": "聞こえた音は？",
+      "choices": [
+        "어",
+        "오"
+      ],
+      "answer": 1,
+      "choicesAreKo": true
+    },
+    {
+      "type": "listen",
+      "audio": "으",
+      "prompt": "聞こえた音は？",
+      "choices": [
+        "우",
+        "으"
+      ],
+      "answer": 1,
+      "choicesAreKo": true
+    },
+    {
+      "type": "listen",
+      "audio": "오이",
+      "prompt": "聞こえた単語の意味は？",
+      "choices": [
+        "きゅうり",
+        "子ども",
+        "牛乳"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "listen",
+      "audio": "아이",
+      "prompt": "聞こえた単語の意味は？",
+      "choices": [
+        "牛乳",
+        "歯",
+        "子ども"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "choice",
+      "prompt": "唇を横に引いて出す「ウ」は？",
+      "choices": [
+        "우",
+        "으",
+        "오"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "speak",
+      "prompt": "聞いて、まねして言ってみよう",
+      "ko": "우유",
+      "kana": "ウユ",
+      "ja": "牛乳"
+    }
+  ]
+}
